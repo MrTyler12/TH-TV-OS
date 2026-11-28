@@ -1,11 +1,11 @@
 {
   "package": "de.chefe.launcher",
-  "versionCode": 13,
-  "versionName": "Amber",
-  "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Amber.apk",
+  "versionCode": 14,
+  "versionName": "Willow",
+  "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/WillowBeta2.apk",
   "sha256": "",
-  "Betaapk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/WillowBeta2.apk",
-  "betaVersionCode": 14,
-  "betaVersionName": "Willow Beta 2",
+  "Betaapk": "",
+  "betaVersionCode": 15,
+  "betaVersionName": "",
   "betaSha256": ""
 }
