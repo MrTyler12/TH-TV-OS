@@ -1,11 +1,16 @@
 {
   "package": "de.chefe.launcher",
-  "versionCode": 14,
-  "versionName": "Willow",
-  "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/WillowBeta2.apk",
-  "sha256": "",
+  "versionCode": 15,
+  "versionName": "Squeak",
+  "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Squeak.apk",
+  "sha256": "fa8360d458edb06961ab3a75ab26a9fbf0e705834209b8c83657f94e76fedc23",
   "Betaapk": "",
-  "betaVersionCode": 15,
+  "betaVersionCode": 16,
   "betaVersionName": "",
-  "betaSha256": ""
+  "betaSha256": "",
+  "notes": [
+    "Schneller und viel kleiner: gut 1 MB statt 46 MB",
+    "Kleiner Dock für alle (Einstellungen › Darstellung)",
+    "Updates installieren, planen oder überspringen"
+  ]
 }
