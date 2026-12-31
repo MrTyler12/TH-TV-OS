@@ -19,7 +19,17 @@
       "category": "Unterhaltung",
       "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Tyler/SmartTube_stable_32.71_armeabi-v7a.apk",
       "icon": "https://github.com/MrTyler12/TH-TV-OS/blob/main/Tyler/icons/leaguesgmbh_logo.jpeg"
-    }
+    },
+    {
+    "id": "kino",
+    "name": "MegaKino",
+    "package": "de.chefe.kino",
+    "version": "1.0",
+    "description": "Eine Website übertragung für MegaKino ohne Werbung",
+    "category": "Unterhaltung",
+    "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Tyler/kino.apk",
+    "icon": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Tyler/icons/kino.png"
+  }
 ]
 }
 
