@@ -4,7 +4,7 @@
       "id": "mediathektv",
       "name": "Mediathek TV",
       "package": "de.chefe.mediathektv",
-      "version": "2.0",
+      "version": "2.1",
       "description": "Filme und Serien aus den öffentlich-rechtlichen Mediatheken wie bei einem Streamingdienst.",
       "category": "Unterhaltung",
       "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Tyler/mediathektv.apk",
