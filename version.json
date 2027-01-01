@@ -4,15 +4,15 @@
   "versionName": "Mandy",
   "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Mandy17.apk",
   "sha256": "894a2098e548c1cc3e926a84079c4487e28f8ccefe4ca5d47004939abb115d2b",
-  "Betaapk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/GeneBeta3.apk",
-  "betaVersionCode": 1803,
-  "betaVersionName": "Gene Beta 3",
-  "betaSha256": "981d4ca75325d86c6edbaad1d5bf27c8332ded5be8772e261b6689d4162d8c36",
+  "Betaapk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/GeneBeta4.apk",
+  "betaVersionCode": 1804,
+  "betaVersionName": "Gene Beta 4",
+  "betaSha256": "fc411447411e0b9cf0ac261ffb6309a30ae168731816f6f6e58daebc431df2b1",
   "notes": [
     "Wer schaut? Jeder bekommt sein eigenes Profil mit eigenen Apps",
     "Kinderprofil: nur freigegebene Apps, mit Zeitlimit pro Tag",
     "Weiter geht's: angefangene Filme und Serien direkt auf der Startseite",
     "Zweimal Home drücken öffnet das Schnellmenü aus jeder App",
-    "Beta 3: Der Kino-Knopf in der Suche ist weg"
+    "Beta 4: Das Wetter liegt nicht mehr unter der Suche"
   ]
 }
