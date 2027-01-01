@@ -4,14 +4,15 @@
   "versionName": "Mandy",
   "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Mandy17.apk",
   "sha256": "894a2098e548c1cc3e926a84079c4487e28f8ccefe4ca5d47004939abb115d2b",
-  "Betaapk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/GeneBeta2.apk",
-  "betaVersionCode": 1802,
-  "betaVersionName": "Gene Beta 2",
-  "betaSha256": "114462bb42dac83e730e03f0557ec1e9ac0f2adb9c256caa6bc9e5becc1635f8",
+  "Betaapk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/GeneBeta3.apk",
+  "betaVersionCode": 1803,
+  "betaVersionName": "Gene Beta 3",
+  "betaSha256": "981d4ca75325d86c6edbaad1d5bf27c8332ded5be8772e261b6689d4162d8c36",
   "notes": [
     "Wer schaut? Jeder bekommt sein eigenes Profil mit eigenen Apps",
     "Kinderprofil: nur freigegebene Apps, mit Zeitlimit pro Tag",
     "Weiter geht's: angefangene Filme und Serien direkt auf der Startseite",
-    "Zweimal Home drücken öffnet das Schnellmenü aus jeder App"
+    "Zweimal Home drücken öffnet das Schnellmenü aus jeder App",
+    "Beta 3: Der Kino-Knopf in der Suche ist weg"
   ]
 }
