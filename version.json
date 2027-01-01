@@ -1,17 +1,17 @@
 {
   "package": "de.chefe.launcher",
-  "versionCode": 16,
-  "versionName": "Squeak",
-  "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Squeak16.apk",
-  "sha256": "076f3e69d9e391975025467654fd2a6fd12c1315728c24305090157bbdfb8feb",
-  "Betaapk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/MandyBeta2.apk",
-  "betaVersionCode": 18,
-  "betaVersionName": "Mandy Beta 2",
-  "betaSha256": "0e2a5ad12edfb6b5753432e745dd38dabf9983487f4f5470639f594139be4c69",
+  "versionCode": 1710,
+  "versionName": "Mandy",
+  "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Mandy17.apk",
+  "sha256": "894a2098e548c1cc3e926a84079c4487e28f8ccefe4ca5d47004939abb115d2b",
+  "Betaapk": "",
+  "betaVersionCode": 0,
+  "betaVersionName": "",
+  "betaSha256": "",
   "notes": [
-    "Sofort startklar: Einschalten und loslegen",
-    "Schnellmenü: Halte Home gedrückt für Sleep-Timer, Kopfhörer und deine letzten Apps",
-    "Farbwelt: TH TV OS nimmt die Farben deines Hintergrunds an",
-    "Wetter auf der Startseite und im Bildschirmschoner"
+    "Wer schaut? Jeder bekommt sein eigenes Profil mit eigenen Apps",
+    "Kinderprofil: nur freigegebene Apps, mit Zeitlimit pro Tag",
+    "Weiter geht's: angefangene Filme und Serien direkt auf der Startseite",
+    "Zweimal Home drücken öffnet das Schnellmenü aus jeder App"
   ]
 }
