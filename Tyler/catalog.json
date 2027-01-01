@@ -32,10 +32,10 @@
     },
     {
     "id": "kino",
-    "name": "KINO",
+    "name": "MEGAKINO",
     "package": "de.chefe.kino",
     "version": "1.2",
-    "description": "Deine Website als TV-App, mit Popup-Blocker und Mauszeiger für die Fernbedienung.",
+    "description": "Megakino ohne werbung auf dem Fehrnseher",
     "category": "Unterhaltung",
     "apk": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Tyler/kino.apk",
     "icon": "https://github.com/MrTyler12/TH-TV-OS/raw/refs/heads/main/Tyler/icons/kino.png"
